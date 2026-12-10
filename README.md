@@ -16,7 +16,7 @@
 
 ![上方为六张旅行原片，下方为拾光实际导出的六寸相纸](docs/images/seaside-six-to-one.jpg)
 
-**这一天拍的 6 张照片，冲洗 1 张就够了。** [打开原尺寸六寸冲洗 JPG（1800 × 1200 px，300 DPI）](examples/seaside/prints/six-inch-six-up.jpg)。照片与冲洗图没有经过事后旋转或重绘；冲洗 JPG 由拾光 V1.1.0 从原片直接导出。
+**6 张旅行示例，拼成 1 张六寸相纸**。原片为 AI 生成的演示素材，冲洗 JPG 由拾光 V1.1.0 实际导出。[打开原尺寸六寸冲洗 JPG（1800 × 1200 px，300 DPI）](examples/seaside/prints/six-inch-six-up.jpg)。
 
 ## 如果只想突出一张照片
 
