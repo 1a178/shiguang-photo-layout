@@ -1,0 +1,11 @@
+拾光·照片拼版工具 V1.0.0 第三方组件声明
+
+本软件在本机离线运行。便携包包含 Python 运行时和以下组件的二进制文件；本文件只记录本次实际构建所用版本，不构成任意商业分发许可承诺。再次分发前应核对各组件当时的许可证和适用义务。
+
+PySide6 Essentials 6.10.2 / Shiboken6 6.10.2 / Qt 6.10.2：发行包元数据标记 LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only。项目按 LGPLv3 选项说明；用户应能获取相应许可文本及组件源代码，并遵守动态库替换、反向工程等适用条件。许可文本见 LGPL-3.0.txt 与 GPL-3.0.txt。官方许可信息：https://doc.qt.io/qtforpython-6.10/licenses.html 和 https://www.qt.io/development/open-source-lgpl-obligations 。Qt 的完整 LGPLv3 文本：https://doc.qt.io/qt-6/lgpl.html 。
+Pillow 13.0.0：MIT-CMU，许可文本见 Pillow_LICENSE.txt。
+pillow-heif 1.8.1：BSD-3-Clause，许可文本见 pillow-heif_LICENSE.txt；其随包依赖声明见 pillow-heif_捆绑组件许可.txt。
+PyInstaller 6.22.3：GPLv2-or-later，含专门的打包分发例外；许可文本见 PyInstaller_COPYING.txt。
+Python 运行时：PSF License Version 2，随运行时的许可文本见 Python_LICENSE.txt；官方许可：https://docs.python.org/3.12/license.html 。
+
+以上链接提供上游完整条款和源代码入口。请勿把本声明解释为对商业发行合规性的最终审核。
