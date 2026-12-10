@@ -37,9 +37,8 @@ def main():
         __import__(module)
     docs = ROOT / "文档"
     manual = f"拾光照片拼版工具V{__version__}用户使用手册"
-    required = [docs / f"{manual}.pdf",
-                docs / f"{manual}.docx",
-                ROOT / "快速上手.txt", ROOT / "常见问题.txt", ROOT / "版本更新记录.txt"]
+    manual_pdf = docs / f"{manual}.pdf"
+    required = [ROOT / "快速上手.txt", ROOT / "常见问题.txt", ROOT / "版本更新记录.txt"]
     missing = [str(p) for p in required if not p.is_file()]
     if missing:
         raise RuntimeError("发布文档缺失：" + "；".join(missing))
@@ -75,7 +74,11 @@ def main():
         for name in ("启动拾光.bat", "启动拾光_调试模式.bat", "快速上手.txt",
                      "常见问题.txt", "版本更新记录.txt"):
             shutil.copy2(ROOT / name, portable / name)
-        shutil.copy2(required[0], portable / "使用说明.pdf")
+        if manual_pdf.is_file():
+            shutil.copy2(manual_pdf, portable / "使用说明.pdf")
+        demo = ROOT / "示例" / "示例照片"
+        if demo.is_dir():
+            shutil.copytree(demo, portable / "示例照片")
         licenses = ROOT / "文档" / "第三方许可证"
         shutil.copytree(licenses, portable / "第三方许可证")
 

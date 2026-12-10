@@ -1,0 +1,4 @@
+六张演示图片由本项目的 scripts/create_public_demo.py 使用 Pillow 原创绘制。
+均为非私人示意插画，不含真实人物、拍摄地点、GPS 或相机 EXIF。
+示例成品由 MemoryLayout 1.1.0 的 export_project 从这六张原图重新渲染，非界面截图。
+图片仅作为本项目的演示与复现素材；项目本身尚未选择统一的开源许可证。

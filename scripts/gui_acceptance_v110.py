@@ -93,14 +93,21 @@ def screenshot(name):
 
 
 def select_photo_rows(rows):
+    assert rows and max(rows) < window.photos.count(), (rows, window.photos.count())
     window.photos.clearSelection()
-    for row in rows:
+    first = window.photos.item(rows[0])
+    window.photos.scrollToItem(first)
+    QTest.qWait(100)
+    QTest.mouseClick(window.photos.viewport(), Qt.LeftButton,
+                     pos=window.photos.visualItemRect(first).center())
+    for row in rows[1:]:
         item = window.photos.item(row)
         window.photos.scrollToItem(item)
-        QApplication.processEvents()
+        QTest.qWait(100)
         QTest.mouseClick(window.photos.viewport(), Qt.LeftButton,
                          Qt.ControlModifier, window.photos.visualItemRect(item).center())
-    assert len(window.photos.selectedItems()) == len(rows)
+    selected = {window.photos.row(item) for item in window.photos.selectedItems()}
+    assert selected == set(rows), (rows, selected, window.photos.count())
 
 
 def select_combo(combo, text):
